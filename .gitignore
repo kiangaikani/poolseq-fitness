@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.Rhistory
+
+# Pipeline output — never commit results to the repo
+output/
+barseq_output/
+analysis_*/
+*_tmp/
+
+# Large sequencing files
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+
+# Temporary Excel lock files
+~$*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
